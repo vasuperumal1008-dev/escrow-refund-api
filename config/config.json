@@ -1,0 +1,10 @@
+{
+    "development": {
+        "username": "postgres",
+        "password": "sql123",
+        "database": "escrow_db",
+        "host": "localhost",
+        "dialect": "postgres",
+        "port": 5432
+    }
+}
